@@ -93,6 +93,9 @@ def run_tuning():
     import sklearn
     from src.data import SOURCE_SHA256
 
+    if (ROOT / "outputs/evaluation_record.json").exists():
+        raise ValueError("Final evaluation exists; tuning is closed for this test split.")
+
     train, holdout = make_split(clean_data(load_data()))
     candidates, selected = tune_models(train[FEATURES], train["Churn"])
     tables = ROOT / "outputs/tables"

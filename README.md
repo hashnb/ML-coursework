@@ -2,7 +2,8 @@
 
 CM2604 Coursework Part 1. The project explores the training data and prepares
 it for modelling. All three classifiers have baseline and tuned configurations.
-Final-test evaluation and the report are later phases.
+Final-test evaluation and a synthetic prediction demonstration are complete.
+The report is the remaining planned phase.
 
 ## Run
 
@@ -92,6 +93,26 @@ The baseline-settings hash in the frozen file uses UTF-8 text with LF newlines.
 The user confirmed baseline versus tuned as the working interpretation of both
 experimental settings; the lecturer's intended meaning remains unclarified.
 
+Final evaluation uses the fixed configurations on 1,409 test customers, after
+fitting on all 5,634 training customers. The selected KNN has accuracy 0.7842,
+precision 0.5989, recall 0.5668, F1 0.5824 and ROC-AUC 0.8272. It detects 212
+churners, misses 162 and makes 142 false alarms. Logistic regression has higher
+test F1 (0.6040), but the pre-test KNN selection is retained. No post-test tuning
+or threshold adjustment is performed.
+
+src/evaluate.py checks the Phase 4 snapshot and split before fitting. It saves
+final_results.csv and selected_subgroup_errors.csv under outputs/tables. The
+notebook saves confusion matrices and ROC/precision-recall curves. Subgroup
+rates are descriptive and do not certify fairness. prediction_example.json
+contains an invented customer and has no observed outcome. Customer-level test
+predictions stay local in the ignored data/processed folder.
+
+evaluation_record.json records the completed test evaluation. The immutable
+frozen_configuration.json remains the pre-test snapshot, including its historical
+final_test_evaluated=false field. Tuning is closed once the evaluation record
+exists. Notebook reruns load saved CV scores and reproduce only the fixed final
+evaluation. They do not search again or change the selected configuration.
+
 The [model-comparison notebook](notebooks/02_model_comparison.ipynb) compares
 KNN, logistic regression and random forest on the same five training folds.
 Each complete pipeline is fitted within its fold. Full settings are saved in
@@ -101,7 +122,8 @@ summaries are in outputs/tables/baseline_folds.csv and baseline_comparison.csv.
 Logistic regression has the highest mean baseline churn F1 (0.5930), compared
 with KNN (0.5463) and random forest (0.5385). Mean churn F1 is the primary score
 for the planned tuning phase, with the other metrics retained to explain
-tradeoffs. These are validation results; the final test remains reserved.
+tradeoffs. These are the saved development-CV results; final-test results are
+reported above and kept separate from model selection.
 The notebook explains false alarms, missed churners and limitations.
 
 - notebooks/01_data_exploration.ipynb: inspection, cleaning decisions and EDA.
@@ -117,6 +139,7 @@ The notebook explains false alarms, missed churners and limitations.
 - tests/test_preprocessing.py: missing values, new categories, scaling and fold isolation.
 - tests/test_models.py: pipeline roles and independent prediction/metric checks.
 - tests/test_tuning.py: baseline grid coverage and independent selected-candidate fold scores.
+- src/evaluate.py and tests/test_evaluate.py: frozen evaluation, error review and checks.
 
 The notebook records findings and limitations. These sample data cannot establish
 why a customer leaves or guarantee performance on another company's customers.

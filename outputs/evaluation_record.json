@@ -1,0 +1,11 @@
+{
+  "test_evaluated": true,
+  "frozen_configuration_sha256": "62de0c01353580233873b8e3f025eda4da4a1536f85e92ec89167797523c228f",
+  "selected_configuration": "Tuned: KNN",
+  "training_rows": 5634,
+  "test_rows": 1409,
+  "prediction_rule": "classifier.predict; unchanged",
+  "configurations_evaluated": 7,
+  "post_test_tuning": false,
+  "final_results_sha256": "2303dd1321604593142ed2c60c671d16a1a8c5eeb4cd7cc2a1bad5422f4b58d5"
+}
