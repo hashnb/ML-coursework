@@ -33,6 +33,9 @@ the frozen evaluation and inspect rendered pages. The verification record
 contains the final counts and file hashes. A PDF text check confirms the code
 appendix is searchable text, not screenshots.
 
+Text-file checksums use UTF-8 text with LF newlines so Git's line-ending
+normalisation does not change the result. Word/PDF checksums use exact bytes.
+
 ## Open before submission
 
 - Review the report and source code personally; correct any factual detail that does not match your own work or instructions.

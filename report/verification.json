@@ -59,7 +59,8 @@
   "artifact_sha256": {
     "ML Coursework Report.docx": "1663cd881e95c8f6c6c4439a4eb44883d1a2962f8839d28858b35e7f3cfd50fa",
     "ML Coursework Report.pdf": "82b7a610688b313c8e3be5c17f39238218258221d0d042aae75e2f31c3aa53f2",
-    "Report.md": "08ed773781fc2f890b814bb6e25a51d8919e582698451f2da5b9cdae95129d51",
-    "code_manifest.json": "c0ee484925c1fef09302fc43d1e3dcee5fa589b789d7a282112ea670970c9b35"
-  }
+    "Report.md": "168e4a1c2392b4dfaf36d77508b7b60fd81943d0689e876d48b571721fe01537",
+    "code_manifest.json": "e26ec714de71c355acddd7e23e9e03034a193e41596e701970cd590c593b8387"
+  },
+  "text_hash_normalization": "UTF-8 text with LF newlines; binary DOCX/PDF hashes use original bytes"
 }
