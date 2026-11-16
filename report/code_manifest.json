@@ -1,0 +1,213 @@
+{
+  "main_text_words": 1625,
+  "limit": 2000,
+  "count_method": "alphanumeric tokens; includes headings, captions and citations",
+  "source_blocks": [
+    {
+      "source": "src/__init__.py",
+      "sha256": "08bc65655210cca7df3f701cacb6f6519844848e60f90d0a6b6ed2b604430cb6",
+      "lines": 1
+    },
+    {
+      "source": "src/data.py",
+      "sha256": "a7d8efd49ec0fbdcd291bd9f4ee1ff24c75be12dfdfbf64ed9b636c53e86eb18",
+      "lines": 72
+    },
+    {
+      "source": "src/evaluate.py",
+      "sha256": "ce6f63480712a56b372605403b45861d928b2fb4d36fb666d1b5432764dbc69e",
+      "lines": 130
+    },
+    {
+      "source": "src/models.py",
+      "sha256": "148bf39baca7820e176ef269a0fbf5d002b569bcad81b4ce74efd5f234155dd1",
+      "lines": 42
+    },
+    {
+      "source": "src/preprocessing.py",
+      "sha256": "7eb13fbee5698173b7c840da04ff0c6f675f783b1a3f510cad7d33ab3cb05d5d",
+      "lines": 26
+    },
+    {
+      "source": "src/train.py",
+      "sha256": "06577d86db0e44c35f81538d64df5abbc10a8b4c9f0ae4be0bae2bb38b0adbc3",
+      "lines": 142
+    },
+    {
+      "source": "scripts/build_report.py",
+      "sha256": "b02c86b7e21d215de394740f34e486661da4d1f19aa8946dd374cad82c8fda0f",
+      "lines": 223
+    },
+    {
+      "source": "scripts/export_report.ps1",
+      "sha256": "12be9aaaa9ee7e18147ef15b99280c4be4c6605b3db7ca6f8dcf8bd9c48ad9af",
+      "lines": 30
+    },
+    {
+      "source": "scripts/run_exploration.py",
+      "sha256": "5cc73664dc0b43dc9a6b03dce421ee30523579dc0ba7f9ad880cfb49319e4f48",
+      "lines": 7
+    },
+    {
+      "source": "scripts/run_notebook.py",
+      "sha256": "a4d8bd32d0305796afbdca8ed776ac81ab8a8f3efdb4395dc9fe268a4083e184",
+      "lines": 34
+    },
+    {
+      "source": "scripts/run_preprocessing.py",
+      "sha256": "a75e6a1d5b1108fdf61761cb258f367a59f8e327d47d848a5ebcfb636c6e01f5",
+      "lines": 53
+    },
+    {
+      "source": "tests/test_data.py",
+      "sha256": "8008310292a594de5536388f0b8e55ae4806d061b5701510abc4d04b6f41e310",
+      "lines": 66
+    },
+    {
+      "source": "tests/test_evaluate.py",
+      "sha256": "c6c8116b68bcc3ded16900d51f974310d1f01cc22c0c3dc237ae2db437455633",
+      "lines": 62
+    },
+    {
+      "source": "tests/test_models.py",
+      "sha256": "6a2dd989d1f6e0528db0346f72dc6f8b27c29db618676baf187d6c9c88f464b8",
+      "lines": 53
+    },
+    {
+      "source": "tests/test_preprocessing.py",
+      "sha256": "7242c41c10fe585d537766ae643553e4dff1f302a3315ae7c03e4591ad5c53fc",
+      "lines": 80
+    },
+    {
+      "source": "tests/test_tuning.py",
+      "sha256": "695dca1be49a5049c45d5b7ee7d937f984d056b8ab8f46e9aa9fbeb110426201",
+      "lines": 44
+    },
+    {
+      "source": "notebooks/01_data_exploration.ipynb code cell 2 explore-02",
+      "sha256": "077532c3ff4fbce221153d780a1d099c44856b6e882f54f7cb67250c62c4ae6b",
+      "lines": 19
+    },
+    {
+      "source": "notebooks/01_data_exploration.ipynb code cell 4 explore-04",
+      "sha256": "274040b74bf6c6c4a5c0630d6c682f4c1a175f22f86aaf49aa79a585abada54e",
+      "lines": 12
+    },
+    {
+      "source": "notebooks/01_data_exploration.ipynb code cell 6 explore-06",
+      "sha256": "04052a3c617de517634124d9af876aaaf90a6599e1093fac409d9c9ac396d2a3",
+      "lines": 16
+    },
+    {
+      "source": "notebooks/01_data_exploration.ipynb code cell 8 explore-08",
+      "sha256": "d97d30410ffe8084a4f204fb77fb743eda6a22e8254d3d7d2222bc349476c164",
+      "lines": 13
+    },
+    {
+      "source": "notebooks/01_data_exploration.ipynb code cell 10 explore-10",
+      "sha256": "ac0630bf08420fa1632b8783eda1e49a627a4beda1fe0bad5a2e5b35784ddfdc",
+      "lines": 13
+    },
+    {
+      "source": "notebooks/01_data_exploration.ipynb code cell 13 explore-13",
+      "sha256": "dd91b133a3a2befac117676e720dd984698a9ddedbf22b41af884c466fa7c7e0",
+      "lines": 19
+    },
+    {
+      "source": "notebooks/01_data_exploration.ipynb code cell 16 explore-16",
+      "sha256": "3b70591ae9fc511d70babf350aba90a159db80a65b7bb0f76b959445b09f7369",
+      "lines": 20
+    },
+    {
+      "source": "notebooks/01_data_exploration.ipynb code cell 19 explore-19",
+      "sha256": "9a0a91f689e68ebcce1e1555b9f547a2897cd0e7af7b68a883db3bb281810f04",
+      "lines": 17
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 2 baseline-02",
+      "sha256": "10fccf5ec199a537a720ab9f17020aa7938454bf3b84d075ee598acf09e15524",
+      "lines": 13
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 4 baseline-04",
+      "sha256": "70dc5419383f1394c8705815ef386be78009b8a128a7fd6871d5f5064a1089d1",
+      "lines": 7
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 6 baseline-06",
+      "sha256": "25d1b0ed464e8ccdd91854424f3d7b6a4f9e5aa505820411710e8429d363c4b3",
+      "lines": 7
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 8 baseline-08",
+      "sha256": "50a2891b20a9f23dc658c21c213fb976f1834f9ad52aef3810d31caa53201201",
+      "lines": 13
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 11 tuning-02",
+      "sha256": "83c1e03935c788ee9810bb4b499e4f43ec67f592c3e8afa3d53f3222d28b496a",
+      "lines": 9
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 13 tuning-04",
+      "sha256": "3b0314557bc4c22b5db2f7ceabe7c7819155cba3e39c9e251282cefc46621d11",
+      "lines": 14
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 16 final-02",
+      "sha256": "04344b772d1f4644d91327a38a4a1ce15885a5398ccef80e54d44407f13826e8",
+      "lines": 7
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 18 final-04",
+      "sha256": "b366a2515757be90ff06ff13561693cea67af6dadd65495c48e5f0146d2ba0d5",
+      "lines": 16
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 20 final-06",
+      "sha256": "2890645f2b443bc40b063718a4e627f79351903ecc34b9bbfbb3393328ae59c9",
+      "lines": 21
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 22 final-08",
+      "sha256": "db9e9793e0bb416e527a2d944a0202654c82405682f7a5254fc2d8c4615a57cb",
+      "lines": 1
+    },
+    {
+      "source": "notebooks/02_model_comparison.ipynb code cell 24 final-10",
+      "sha256": "4a3f4eb8b4b2d589f541be32bf29a84c6840fcf76912997c70fbd60757a014de",
+      "lines": 6
+    },
+    {
+      "source": "requirements.txt",
+      "sha256": "f02f4acf3e6a6a7339b2cf424c9aa49845d6a8e33da22e0ef23374baa078429a",
+      "lines": 7
+    },
+    {
+      "source": "report/requirements.txt",
+      "sha256": "deedabb4d330d1bf0a213c0bc594ad765f91248be7e7ed0d3cae8f8a80286db5",
+      "lines": 1
+    },
+    {
+      "source": ".gitignore",
+      "sha256": "be6d958af06d4dd05d4033f90d5e6aa39a5bf1724d32901fbe85a8a6dccd46d1",
+      "lines": 8
+    },
+    {
+      "source": ".gitattributes",
+      "sha256": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+      "lines": 2
+    },
+    {
+      "source": "outputs/baseline_settings.json",
+      "sha256": "498a2d291601320ee17d28bd6fbdfe04912e7df32d852a08cfbed2c68a18da47",
+      "lines": 66
+    },
+    {
+      "source": "outputs/frozen_configuration.json",
+      "sha256": "62de0c01353580233873b8e3f025eda4da4a1536f85e92ec89167797523c228f",
+      "lines": 117
+    }
+  ],
+  "total_code_lines": 1509
+}

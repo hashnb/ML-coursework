@@ -3,7 +3,23 @@
 CM2604 Coursework Part 1. The project explores the training data and prepares
 it for modelling. All three classifiers have baseline and tuned configurations.
 Final-test evaluation and a synthetic prediction demonstration are complete.
-The report is the remaining planned phase.
+The report and full source-code appendix are complete in editable Word and PDF.
+Personal review, Moodle submission details, upload and viva remain separate actions.
+
+## Report and final handoff
+
+- [Editable Word report](report/ML%20Coursework%20Report.docx)
+- [PDF report](report/ML%20Coursework%20Report.pdf)
+- [Prose source](report/Report.md) and [complete text-code appendix](report/Code%20Appendix.md)
+- [Final checks and open submission details](report/Final%20Checks.md)
+- [Verification record](report/verification.json) and [source manifest](report/code_manifest.json)
+
+The report has 1,625 conservatively counted main-text words, including headings,
+captions and citations. Each report includes all 41 source blocks as text and
+the genuine selected AI-assistance record. It reports the frozen KNN honestly,
+including the higher logistic-regression test F1 and subgroup limitations.
+The Word/PDF layout and searchable code appendix were checked on all 34 pages.
+No Moodle submission, viva attendance, student mastery or grade is claimed.
 
 ## Run
 
