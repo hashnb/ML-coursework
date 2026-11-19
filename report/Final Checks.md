@@ -1,5 +1,10 @@
 # Final coursework handoff
 
+The latest layout revision is available in [Word](formatted/2522821_20240709_Bodhinagoda.docx)
+and [PDF](formatted/2522821_20240709_Bodhinagoda.pdf), with confirmed cover details.
+See the [19 November formatting checks](formatted/Formatting%20Checks.md).
+The earlier report pair and its verification record below remain unchanged.
+
 The report is available as editable Word and PDF. Each contains the main
 report, references, the complete text-code Appendix A and the AI assistance
 Appendix B. Report.md is the editable prose source; Code Appendix.md is a

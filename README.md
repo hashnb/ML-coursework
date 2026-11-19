@@ -8,17 +8,21 @@ Personal review, Moodle submission details, upload and viva remain separate acti
 
 ## Report and final handoff
 
-- [Editable Word report](report/ML%20Coursework%20Report.docx)
-- [PDF report](report/ML%20Coursework%20Report.pdf)
+- [Current formatted Word report](report/formatted/2522821_20240709_Bodhinagoda.docx)
+- [Current formatted PDF report](report/formatted/2522821_20240709_Bodhinagoda.pdf)
+- [Formatting checks and hashes](report/formatted/Formatting%20Checks.md)
+- Earlier [Word](report/ML%20Coursework%20Report.docx) and [PDF](report/ML%20Coursework%20Report.pdf) retained unchanged
 - [Prose source](report/Report.md) and [complete text-code appendix](report/Code%20Appendix.md)
 - [Final checks and open submission details](report/Final%20Checks.md)
 - [Verification record](report/verification.json) and [source manifest](report/code_manifest.json)
 
-The report has 1,625 conservatively counted main-text words, including headings,
+The current formatted report has 1,633 conservatively counted main-text words, including headings,
 captions and citations. Each report includes all 41 source blocks as text and
 the genuine selected AI-assistance record. It reports the frozen KNN honestly,
 including the higher logistic-regression test F1 and subgroup limitations.
-The Word/PDF layout and searchable code appendix were checked on all 34 pages.
+The current Word/PDF layout and searchable code appendix were checked on all 39 pages.
+The 19 November revision follows the supplied report format and includes the
+confirmed name and student numbers. The earlier 34-page report remains available.
 No Moodle submission, viva attendance, student mastery or grade is claimed.
 
 ## Run
