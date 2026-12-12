@@ -1,4 +1,4 @@
-"""Compare baseline pipelines using the same training-only validation folds."""
+"""Compare and tune models on the development folds."""
 
 import json
 import warnings
@@ -22,7 +22,6 @@ SCORING = {
 
 
 def compare_models(X, y):
-    """Return per-fold metrics and unweighted fold means/sample deviations."""
     folds = list(make_cv().split(X, y))
     records = []
     for name, pipeline in make_models().items():
@@ -58,7 +57,6 @@ def run_comparison():
 
 
 def tune_models(X, y, grids=None):
-    """Search complete pipelines; tied scores retain the first grid candidate."""
     grids = make_search_grids() if grids is None else grids
     folds = list(make_cv().split(X, y))
     candidates, selected = [], []
@@ -77,7 +75,7 @@ def tune_models(X, y, grids=None):
                    "selected": index == best}
             for metric in SCORING:
                 row[f"{metric}_mean"] = float(result[f"mean_test_{metric}"][index])
-                # GridSearchCV reports population SD; use sample SD as in Phase 3.
+                # Use sample standard deviation across folds.
                 values = [float(result[f"split{fold}_test_{metric}"][index]) for fold in range(5)]
                 row[f"{metric}_std"] = float(pd.Series(values).std(ddof=1))
                 if metric == "f1":

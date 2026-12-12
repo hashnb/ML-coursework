@@ -1,4 +1,4 @@
-"""Baseline pipelines and small, explicit hyperparameter grids."""
+"""Baseline models and tuning grids."""
 
 from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import RandomForestClassifier
@@ -31,7 +31,7 @@ def make_models():
 
 
 def make_search_grids():
-    """Include each original baseline so tuning can retain its settings."""
+    """Include the baseline settings in each search."""
     return {
         "KNN": {"classifier__n_neighbors": [5, 15, 25],
                 "classifier__weights": ["uniform", "distance"]},

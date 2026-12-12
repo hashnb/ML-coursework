@@ -1,4 +1,4 @@
-"""Load the original CSV, clean its types and reproduce the reserved split."""
+"""Load, clean and split the Telco data."""
 
 import hashlib
 from io import BytesIO
@@ -25,7 +25,7 @@ FEATURES = NUMERIC_FEATURES + CATEGORICAL_FEATURES
 
 
 def load_data():
-    """Download once if needed; reject a changed source before reading it."""
+    """Read the CSV after verifying its hash."""
     if RAW_PATH.exists():
         contents = RAW_PATH.read_bytes()
     else:
@@ -42,7 +42,7 @@ def load_data():
 
 
 def clean_data(raw):
-    """Keep blank TotalCharges missing; preserve valid service categories."""
+    """Validate values and keep blank TotalCharges missing."""
     if set(raw.columns) != set(FEATURES + ["customerID", "Churn"]):
         raise ValueError("Unexpected dataset columns.")
     data = raw.copy().apply(lambda column: column.str.strip())
@@ -66,7 +66,7 @@ def clean_data(raw):
 
 
 def make_split(data):
-    """Use the original 80/20 stratified split, without fitting transforms."""
+    """Create the fixed 80/20 stratified split."""
     return train_test_split(
         data, test_size=0.20, random_state=42, stratify=data["Churn"],
     )

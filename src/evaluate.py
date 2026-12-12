@@ -1,4 +1,4 @@
-"""Evaluate fixed configurations without further model or threshold selection."""
+"""Evaluate the fixed model settings on the reserved test set."""
 
 import hashlib
 import json
@@ -71,7 +71,6 @@ def subgroup_errors(test, prediction):
 
 
 def synthetic_customer():
-    """Invented demonstration input, not a customer copied from the dataset."""
     return {"tenure": 5, "MonthlyCharges": 85.0, "TotalCharges": 425.0,
             "gender": "Male", "SeniorCitizen": "0", "Partner": "No", "Dependents": "No",
             "PhoneService": "Yes", "MultipleLines": "No", "InternetService": "Fiber optic",
@@ -116,7 +115,6 @@ def run_evaluation():
     tables = ROOT / "outputs/tables"
     results.to_csv(tables / "final_results.csv", index=False, lineterminator="\n")
     groups.to_csv(tables / "selected_subgroup_errors.csv", index=False, lineterminator="\n")
-    # Customer-level evidence stays local under the existing ignored data folder.
     local = ROOT / "data/processed/final_predictions.csv"
     local.parent.mkdir(parents=True, exist_ok=True)
     predictions.to_csv(local, index=False, lineterminator="\n")

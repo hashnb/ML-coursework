@@ -1,4 +1,4 @@
-"""Build unfitted preparation steps for use inside model pipelines."""
+"""Preprocessing for the classifier pipelines."""
 
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
@@ -10,7 +10,6 @@ from src.data import CATEGORICAL_FEATURES, NUMERIC_FEATURES
 
 
 def make_preprocessor(scale_numeric=True):
-    """Impute numeric medians and encode categories using each training fold."""
     numeric_steps = [("imputer", SimpleImputer(strategy="median"))]
     if scale_numeric:
         numeric_steps.append(("scaler", StandardScaler()))
@@ -22,5 +21,4 @@ def make_preprocessor(scale_numeric=True):
 
 
 def make_cv():
-    """Share the same five stratified development folds across comparisons."""
     return StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
